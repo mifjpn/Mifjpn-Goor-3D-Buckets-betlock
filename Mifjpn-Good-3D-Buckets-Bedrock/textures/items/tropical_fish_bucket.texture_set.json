@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "tropical_fish_bucket",
+    "metalness_emissive_roughness": "tropical_fish_bucket_mer",
+    "normal": "tropical_fish_bucket_normal"
+  }
+}

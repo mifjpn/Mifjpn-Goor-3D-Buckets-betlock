@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "bucket",
+    "metalness_emissive_roughness": "bucket_mer",
+    "normal": "bucket_normal"
+  }
+}

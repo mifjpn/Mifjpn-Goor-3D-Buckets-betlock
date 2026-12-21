@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "water_bucket",
+    "metalness_emissive_roughness": "water_bucket_mer",
+    "normal": "water_bucket_normal"
+  }
+}

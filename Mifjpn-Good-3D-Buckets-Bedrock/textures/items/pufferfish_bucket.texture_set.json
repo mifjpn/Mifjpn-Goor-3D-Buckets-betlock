@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "pufferfish_bucket",
+    "metalness_emissive_roughness": "pufferfish_bucket_mer",
+    "normal": "pufferfish_bucket_normal"
+  }
+}

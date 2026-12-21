@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn 3D Buckets & Aquatic Critters PBR (Bedrock)",
+    "description": "11 Hollowed 3D Steel Buckets, Swinging Bail Handles, Wiggling Fish/Axolotl/Tadpole & 128x PBR for Bedrock 26.0+",
+    "uuid": "10200599-084b-50a1-bdad-9eb140f93ffa",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "17a0aed4-1f00-5a39-af29-58770406eea3",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

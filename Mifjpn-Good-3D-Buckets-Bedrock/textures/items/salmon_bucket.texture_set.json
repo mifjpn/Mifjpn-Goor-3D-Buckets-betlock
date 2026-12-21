@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "salmon_bucket",
+    "metalness_emissive_roughness": "salmon_bucket_mer",
+    "normal": "salmon_bucket_normal"
+  }
+}

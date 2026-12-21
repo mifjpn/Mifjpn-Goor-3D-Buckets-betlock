@@ -1,0 +1,88 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.mifjpn.bucket.first_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            "(q.main_hand_item_use_duration > 0.0) ? -1.4 : 1.9",
+            "(q.main_hand_item_use_duration > 0.0) ? (-1.1 + math.sin(q.life_time * 620.0) * 0.28) : -2.8",
+            "(q.main_hand_item_use_duration > 0.0) ? -3.2 : -1.7"
+          ],
+          "rotation": [
+            "(q.main_hand_item_use_duration > 0.0) ? (52.0 + (1.0 - q.main_hand_item_use_duration / math.max(q.main_hand_item_max_duration, 1.0)) * 16.0) : 14.0",
+            "(q.main_hand_item_use_duration > 0.0) ? 0.0 : -24.0",
+            "-5.0"
+          ],
+          "scale": 0.76
+        },
+        "bail_handle": {
+          "rotation": [
+            "28.0 + math.sin(q.life_time * 145.0) * 4.5",
+            "0.0",
+            "0.0"
+          ]
+        },
+        "fluid_surface": {
+          "rotation": [
+            "math.sin(q.life_time * 170.0) * 1.8",
+            "0.0",
+            "math.cos(q.life_time * 155.0) * 1.8"
+          ]
+        },
+        "critter_body": {
+          "position": [
+            "0.0",
+            "math.sin(q.life_time * 240.0) * 0.24",
+            "0.0"
+          ],
+          "rotation": [
+            "0.0",
+            "math.sin(q.life_time * 280.0) * 9.0",
+            "0.0"
+          ]
+        },
+        "critter_tail": {
+          "rotation": [
+            "0.0",
+            "math.sin(q.life_time * 680.0) * 22.0",
+            "0.0"
+          ]
+        }
+      }
+    },
+    "animation.mifjpn.bucket.third_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            0.0,
+            0.8,
+            -1.6
+          ],
+          "rotation": [
+            68.0,
+            4.0,
+            0.0
+          ],
+          "scale": 0.68
+        },
+        "bail_handle": {
+          "rotation": [
+            "24.0 + math.sin(q.life_time * 145.0) * 4.0",
+            "0.0",
+            "0.0"
+          ]
+        },
+        "critter_tail": {
+          "rotation": [
+            "0.0",
+            "math.sin(q.life_time * 680.0) * 22.0",
+            "0.0"
+          ]
+        }
+      }
+    }
+  }
+}
