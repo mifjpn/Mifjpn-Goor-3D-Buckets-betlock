@@ -8,8 +8,6 @@
 
 Procedural **11 Hollowed 3D Steel Buckets, Swinging Bail Handles, Wiggling 3D Aquatic Critters & 128x128 Galvanized/Emissive PBR (`Mifjpn-Good-3D-Buckets-Bedrock.mcpack`)** engineered from scratch for **Minecraft Bedrock Edition 26.0+** (`min_engine_version: 1.26.0`, RenderDragon / Vibrant Visuals).
 
-外部画像や第三者アセットを使用せず、**バニラ全11種のバケツ（空・水・溶岩・牛乳・粉雪 ＋ タラ・サケ・熱帯魚・フグ・ウーパールーパー・おたまじゃくし入り）の中空ブリキ胴＆揺れる取っ手付き 3D Attachable（水棲モブの尾びれスイング・牛乳飲み傾き連動）**、およびインベントリ用の 128x128 金属反射・溶岩発光 PBR 一式を `NumPy` + `Pillow` から自動合成するパック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
